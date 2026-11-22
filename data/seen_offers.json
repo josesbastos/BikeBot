@@ -538,6 +538,21 @@
       "url": "https://ibkbike.pt/en/products/scott-addict-rc-10-2026-sunbeam-black",
       "year": 2026
     },
+    "41f93bd8fb465e37536f23be": {
+      "availability": "in_stock",
+      "domain": "ibkbike.pt",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 8576.0,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Scott Addict RC Team 2027 Watery Blue/Carbon Black",
+      "updated_at": "2026-11-22T19:38:11.819319+00:00",
+      "url": "https://ibkbike.pt/en/products/scott-addict-rc-team-2027-watery-blue-carbon-black",
+      "year": 2027
+    },
     "42296ba34b8633ac0c4e3d18": {
       "availability": "in_stock",
       "domain": "lisbonbike.pt",
