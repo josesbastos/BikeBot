@@ -1442,6 +1442,21 @@
       "url": "https://lisbonbike.pt/produto/bicicleta-orbea-orca-m30-white-lilac/",
       "year": 2027
     },
+    "8ca3ab7f36d32b03359d8ee0": {
+      "availability": "in_stock",
+      "domain": "ibkbike.pt",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 7531.0,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Scott Addict RC 10 2026 Gelato Blue/Gelato Pink - ibkbike.pt",
+      "updated_at": "2026-11-26T03:38:52.147174+00:00",
+      "url": "https://ibkbike.pt/en/products/scott-addict-rc-10-2026-gelato-blue-gelato-pink",
+      "year": 2026
+    },
     "8cae8d1709418d8588c37dc9": {
       "availability": "in_stock",
       "domain": "lisbonbike.pt",
@@ -1706,8 +1721,8 @@
       "size": "L",
       "source": "page_text",
       "target_size_match": true,
-      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...merida scultura 4000 - Bicicletas | OLX PortugalBicicleta MERIDA Scultura Endurance 4000 2025 - sanferbike.comCompre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...merida scultura 4000 - Bicicletas de estrada | OLX PortugalComprar 2025 Merida Scultura Endurance 4000 - Bicicleta de ...",
-      "updated_at": "2026-11-25T19:19:56.536118+00:00",
+      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...merida scultura 4000 - Bicicletas | OLX PortugalBicicleta MERIDA Scultura Endurance 4000 2025 - sanferbike.comCompre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...Comprar 2025 Merida Scultura Endurance 4000 - Bicicleta de ...merida scultura 4000 - Bicicletas de estrada | OLX Portugal",
+      "updated_at": "2026-11-26T03:38:52.147092+00:00",
       "url": "https://www.deporvillage.pt/bicicleta-de-estrada-merida-scultura-4000-2024-cinzento",
       "year": 2024
     },
@@ -1888,8 +1903,8 @@
       "size": "XL",
       "source": "page_text",
       "target_size_match": true,
-      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...merida scultura 4000 - Bicicletas | OLX PortugalBicicleta MERIDA Scultura Endurance 4000 2025 - sanferbike.comCompre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...merida scultura 4000 - Bicicletas de estrada | OLX PortugalComprar 2025 Merida Scultura Endurance 4000 - Bicicleta de ...",
-      "updated_at": "2026-11-25T19:19:56.536141+00:00",
+      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...merida scultura 4000 - Bicicletas | OLX PortugalBicicleta MERIDA Scultura Endurance 4000 2025 - sanferbike.comCompre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...Comprar 2025 Merida Scultura Endurance 4000 - Bicicleta de ...merida scultura 4000 - Bicicletas de estrada | OLX Portugal",
+      "updated_at": "2026-11-26T03:38:52.147107+00:00",
       "url": "https://www.deporvillage.pt/bicicleta-de-estrada-merida-scultura-4000-2024-cinzento",
       "year": 2024
     },
