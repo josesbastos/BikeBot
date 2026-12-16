@@ -859,13 +859,13 @@
       "domain": "us.ibkbike.com",
       "last_alerted": null,
       "model": "Orbea Orca M30",
-      "price": 3052.0,
+      "price": 2969.0,
       "seller_type": "store",
       "size": "57",
       "source": "structured_data",
       "target_size_match": true,
       "title": "Orbea Orca M30 2027 Iris White Gloss/Lilac Matt",
-      "updated_at": "2026-11-20T02:26:06.334712+00:00",
+      "updated_at": "2026-12-16T19:45:25.581603+00:00",
       "url": "https://us.ibkbike.com/products/frames-bike-road-orbea-orca-m30-2027-iris-white-gloss",
       "year": 2027
     },
@@ -1306,6 +1306,21 @@
       "updated_at": "2026-10-26T13:02:46.856553+00:00",
       "url": "https://www.bike-discount.de/en/cannondale-synapse-carbon-4-chalk",
       "year": 2025
+    },
+    "768a03d63ee411c74c539de3": {
+      "availability": "unknown",
+      "domain": "ibkbike.pt",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 3500.0,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "page_text",
+      "target_size_match": true,
+      "title": "Scott Addict eRIDE – IBKBike | Online Bike Shop & Cycling ...",
+      "updated_at": "2026-12-16T19:45:25.581622+00:00",
+      "url": "https://ibkbike.pt/collections/scott-addict-eride",
+      "year": 2024
     },
     "7a560929cc68dd203e11b008": {
       "availability": "in_stock",
