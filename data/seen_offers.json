@@ -1590,6 +1590,21 @@
       "url": "https://www.biciescapa.com/fr/velos/route/cube-attain-c-62-race-2026-90194",
       "year": 2026
     },
+    "97ace3962a9a1c674d77786a": {
+      "availability": "in_stock",
+      "domain": "lisbonbike.pt",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 3599.99,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Bicicleta SCOTT Addict Gravel 30 Mulberry | LisbonBike",
+      "updated_at": "2026-12-16T08:39:15.103683+00:00",
+      "url": "https://lisbonbike.pt/produto/bicicleta-scott-addict-gravel-30-mulberry-purple-2027/",
+      "year": 2027
+    },
     "997803e558b516e4766dd290": {
       "availability": "in_stock",
       "domain": "bike-discount.de",
@@ -2143,8 +2158,8 @@
       "size": "L",
       "source": "structured_data",
       "target_size_match": true,
-      "title": "Bicicleta Carretera Merida Scultura Endurance 4000 2024 ...Bicicletas de carretera Azul - deporvillageBicicletas Merida - deporvillage",
-      "updated_at": "2026-12-04T04:16:45.866010+00:00",
+      "title": "Bicicleta Carretera Merida Scultura Endurance 4000 2024 ...Bicicleta Carretera Merida Scultura Endurance 4000 - Shimano ...Bicicleta Carretera Merida Scultura 4000 | DeporvillageBicicletas Merida - deporvillageMERIDA CARRETERA | Compra Online las Últimas Novedades",
+      "updated_at": "2026-12-16T08:39:15.103599+00:00",
       "url": "https://www.deporvillage.com/bicicleta-carretera-merida-scultura-endurance-4000-2024-verde",
       "year": 2024
     },
@@ -2188,8 +2203,8 @@
       "size": "XL",
       "source": "structured_data",
       "target_size_match": true,
-      "title": "Bicicleta Carretera Merida Scultura Endurance 4000 2024 ...Bicicletas de carretera Azul - deporvillageBicicletas Merida - deporvillage",
-      "updated_at": "2026-12-04T04:16:45.866029+00:00",
+      "title": "Bicicleta Carretera Merida Scultura Endurance 4000 2024 ...Bicicleta Carretera Merida Scultura Endurance 4000 - Shimano ...Bicicleta Carretera Merida Scultura 4000 | DeporvillageBicicletas Merida - deporvillageMERIDA CARRETERA | Compra Online las Últimas Novedades",
+      "updated_at": "2026-12-16T08:39:15.103615+00:00",
       "url": "https://www.deporvillage.com/bicicleta-carretera-merida-scultura-endurance-4000-2024-verde",
       "year": 2024
     },
@@ -2223,6 +2238,21 @@
       "updated_at": "2026-09-10T04:48:29.346881+00:00",
       "url": "https://www.bike-discount.de/en/giant-defy-advanced-3",
       "year": 2026
+    },
+    "d46a3963ddd8d1f03c27a1cd": {
+      "availability": "in_stock",
+      "domain": "lisbonbike.pt",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 3599.99,
+      "seller_type": "store",
+      "size": "58",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Bicicleta SCOTT Addict Gravel 30 Mulberry | LisbonBike",
+      "updated_at": "2026-12-16T08:39:15.103669+00:00",
+      "url": "https://lisbonbike.pt/produto/bicicleta-scott-addict-gravel-30-mulberry-purple-2027/",
+      "year": 2027
     },
     "d517baa682c4a7bb2086a038": {
       "availability": "out_of_stock",
