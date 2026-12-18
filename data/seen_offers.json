@@ -165,6 +165,21 @@
       "url": "https://www.alltricks.pt/F-41505-velos-route-_-cyclocross-_-triathlon/P-3217349-scott_addict_40_road_bike_shimano_105_di2_12v_700_mm_black_2026",
       "year": 2026
     },
+    "179f29dcbcfa62bb48195c3a": {
+      "availability": "in_stock",
+      "domain": "us.ibkbike.com",
+      "last_alerted": null,
+      "model": "Orbea Orca M30",
+      "price": 3890.0,
+      "seller_type": "store",
+      "size": "57",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Orbea Orca M30i 2027 Diamond C.View Matt/Titan Grey Gloss",
+      "updated_at": "2026-12-18T19:52:07.198705+00:00",
+      "url": "https://us.ibkbike.com/products/frames-bike-road-orbea-orca-m30i-2027-diamond-c-view-matt-titan-grey-gloss",
+      "year": 2027
+    },
     "17c3ada7459cae294d7cad29": {
       "availability": "in_stock",
       "domain": "lisbonbike.pt",
@@ -1332,9 +1347,24 @@
       "size": "57",
       "source": "structured_data",
       "target_size_match": true,
-      "title": "Orbea Orca M30 2027 Iris White Gloss/Lilac Matt - ibkbike.com",
-      "updated_at": "2026-11-28T03:24:06.154626+00:00",
+      "title": "Orbea Orca M30 2027 Iris White Gloss/Lilac Matt",
+      "updated_at": "2026-12-18T19:52:07.198680+00:00",
       "url": "https://www.ibkbike.com/products/frames-bike-road-orbea-orca-m30-2027-iris-white-gloss",
+      "year": 2027
+    },
+    "8021c5f4bdb0cc330a41165a": {
+      "availability": "in_stock",
+      "domain": "us.ibkbike.com",
+      "last_alerted": null,
+      "model": "Orbea Orca M30",
+      "price": 3890.0,
+      "seller_type": "store",
+      "size": "57",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "⚡ Orbea Orca M30i 2027 Cobalt Blue/Carbon Raw Matt – IBKBike ...",
+      "updated_at": "2026-12-18T19:52:07.198695+00:00",
+      "url": "https://us.ibkbike.com/products/frames-bike-road-orbea-orca-m30i-2027-cobalt-blue-carbon-raw-matt",
       "year": 2027
     },
     "8188e4784c4873af21143e49": {
