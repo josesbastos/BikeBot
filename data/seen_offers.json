@@ -200,15 +200,15 @@
       "domain": "bikeplanet.pt",
       "last_alerted": null,
       "model": "Scott Addict",
-      "price": 2125.0,
+      "price": 3599.0,
       "seller_type": "store",
       "size": "XL",
       "source": "structured_data",
       "target_size_match": true,
       "title": "SCOTT ADDICT GRAVEL 30 - 2026 – BikePlanet",
-      "updated_at": "2026-10-24T04:39:06.341368+00:00",
+      "updated_at": "2026-12-19T19:12:46.487535+00:00",
       "url": "https://www.bikeplanet.pt/products/scott-addict-gravel-30-2026",
-      "year": 2026
+      "year": 2027
     },
     "1a14aac3cb272dcd792858d3": {
       "availability": "in_stock",
@@ -1678,6 +1678,21 @@
       "title": "Acheter Cube Attain C:62 Race 2026 | Route",
       "updated_at": "2026-09-20T05:07:38.358289+00:00",
       "url": "https://www.biciescapa.com/fr/velos/route/cube-attain-c-62-race-2026-90194",
+      "year": 2026
+    },
+    "97922613250b8e49906900e0": {
+      "availability": "in_stock",
+      "domain": "bikeplanet.pt",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 4165.0,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "SCOTT ADDICT GRAVEL 10 - 2026 – BikePlanet",
+      "updated_at": "2026-12-19T19:12:46.487563+00:00",
+      "url": "https://www.bikeplanet.pt/products/scott-addict-gravel-10-2026",
       "year": 2026
     },
     "97ace3962a9a1c674d77786a": {
