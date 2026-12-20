@@ -944,6 +944,21 @@
       "url": "https://www.bikeplanet.pt/products/bicicleta-scott-addict-rc-10-2026",
       "year": 2026
     },
+    "58c5543ebaed58ffc5b95fe6": {
+      "availability": "in_stock",
+      "domain": "bike-discount.de",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 4899.0,
+      "seller_type": "store",
+      "size": "58",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Scott Addict RC Team Tungsten Grey | Bike-Discount",
+      "updated_at": "2026-12-20T04:58:49.181105+00:00",
+      "url": "https://www.bike-discount.de/en/scott-addict-rc-team-tungsten-grey",
+      "year": 2026
+    },
     "5a2b63b1116ed3ce44ec0463": {
       "availability": "in_stock",
       "domain": "ibkbike.pt",
