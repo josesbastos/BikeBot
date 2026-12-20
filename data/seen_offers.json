@@ -819,8 +819,8 @@
       "size": "58",
       "source": "structured_data",
       "target_size_match": true,
-      "title": "Bicicleta SCOTT Addict 30 Carbon Black | LisbonBike",
-      "updated_at": "2026-10-05T14:37:12.525080+00:00",
+      "title": "Bicicleta SCOTT Addict 30 Carbon Black - LisbonBike",
+      "updated_at": "2026-12-20T21:38:21.516675+00:00",
       "url": "https://lisbonbike.pt/produto/bicicleta-scott-addict-30-carbon-black/",
       "year": 2026
     },
@@ -1901,8 +1901,8 @@
       "size": "L",
       "source": "page_text",
       "target_size_match": true,
-      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...Bicicleta Merida Scultura Endurance 4000 2027 - benebike.ptCompre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...Bicicleta MERIDA Scultura Endurance 4000 2027 - sanferbike.comMERIDA SCULTURA ENDURANCE - MeV - Mobilidade ElétricaSCULTURA ENDURANCE 4000 - Merida Bikes",
-      "updated_at": "2026-12-20T12:08:56.654663+00:00",
+      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...Bicicleta Merida Scultura Endurance 4000 2027 - benebike.ptMERIDA SCULTURA ENDURANCE - MeV - Mobilidade ElétricaCompre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...Bicicleta MERIDA Scultura Endurance 4000 2025 - sanferbike.comBicicleta MERIDA Scultura Endurance 4000 2027 - sanferbike.com",
+      "updated_at": "2026-12-20T21:38:21.516586+00:00",
       "url": "https://www.deporvillage.pt/bicicleta-de-estrada-merida-scultura-4000-2024-cinzento",
       "year": 2024
     },
@@ -2083,8 +2083,8 @@
       "size": "XL",
       "source": "page_text",
       "target_size_match": true,
-      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...Bicicleta Merida Scultura Endurance 4000 2027 - benebike.ptCompre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...Bicicleta MERIDA Scultura Endurance 4000 2027 - sanferbike.comMERIDA SCULTURA ENDURANCE - MeV - Mobilidade ElétricaSCULTURA ENDURANCE 4000 - Merida Bikes",
-      "updated_at": "2026-12-20T12:08:56.654679+00:00",
+      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...Bicicleta Merida Scultura Endurance 4000 2027 - benebike.ptMERIDA SCULTURA ENDURANCE - MeV - Mobilidade ElétricaCompre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...Bicicleta MERIDA Scultura Endurance 4000 2025 - sanferbike.comBicicleta MERIDA Scultura Endurance 4000 2027 - sanferbike.com",
+      "updated_at": "2026-12-20T21:38:21.516621+00:00",
       "url": "https://www.deporvillage.pt/bicicleta-de-estrada-merida-scultura-4000-2024-cinzento",
       "year": 2024
     },
@@ -2293,8 +2293,8 @@
       "size": "L",
       "source": "structured_data",
       "target_size_match": true,
-      "title": "Bicicleta Carretera Merida Scultura Endurance 4000 2024 ...Bicicleta Carretera Merida Scultura 4000 | DeporvillageBicicleta Carretera Merida Scultura Endurance 4000 - Shimano ...Bicicletas Merida - deporvillageMERIDA | Compra Online las Últimas Novedades - deporvillage",
-      "updated_at": "2026-12-20T17:33:52.290484+00:00",
+      "title": "Bicicleta Carretera Merida Scultura Endurance 4000 2024 ...Bicicleta Carretera Merida Scultura Endurance 4000 - Shimano ...Bicicleta Carretera Merida Scultura 4000 | DeporvillageBicicletas Merida - deporvillageMERIDA | Compra Online las Últimas Novedades - deporvillage",
+      "updated_at": "2026-12-20T21:38:21.516608+00:00",
       "url": "https://www.deporvillage.com/bicicleta-carretera-merida-scultura-endurance-4000-2024-verde",
       "year": 2024
     },
@@ -2328,6 +2328,21 @@
       "url": "https://www.bike-discount.de/en/giant-defy-advanced-pro-1-midnight-moon",
       "year": 2027
     },
+    "cf7b0361cfbe6534daa1e6e4": {
+      "availability": "in_stock",
+      "domain": "alltricks.pt",
+      "last_alerted": null,
+      "model": "Orbea Orca M30",
+      "price": 2599.0,
+      "seller_type": "store",
+      "size": "57",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Orbea Orca M30 Road Bike with Shimano 105 12-speed drivetrain ...",
+      "updated_at": "2026-12-20T21:38:21.516665+00:00",
+      "url": "https://www.alltricks.pt/F-41505-velos-route-_-cyclocross-_-triathlon/P-3344363-orbea_orca_m30_road_bike_with_shimano_105_12_speed_drivetrain__700_mm__black_grey__2027",
+      "year": 2027
+    },
     "d0c29de9b5deab0b3ae2d1fc": {
       "availability": "out_of_stock",
       "domain": "deporvillage.com",
@@ -2338,8 +2353,8 @@
       "size": "XL",
       "source": "structured_data",
       "target_size_match": true,
-      "title": "Bicicleta Carretera Merida Scultura Endurance 4000 2024 ...Bicicleta Carretera Merida Scultura 4000 | DeporvillageBicicleta Carretera Merida Scultura Endurance 4000 - Shimano ...Bicicletas Merida - deporvillageMERIDA | Compra Online las Últimas Novedades - deporvillage",
-      "updated_at": "2026-12-20T17:33:52.290500+00:00",
+      "title": "Bicicleta Carretera Merida Scultura Endurance 4000 2024 ...Bicicleta Carretera Merida Scultura Endurance 4000 - Shimano ...Bicicleta Carretera Merida Scultura 4000 | DeporvillageBicicletas Merida - deporvillageMERIDA | Compra Online las Últimas Novedades - deporvillage",
+      "updated_at": "2026-12-20T21:38:21.516632+00:00",
       "url": "https://www.deporvillage.com/bicicleta-carretera-merida-scultura-endurance-4000-2024-verde",
       "year": 2024
     },
