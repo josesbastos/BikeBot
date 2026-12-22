@@ -714,8 +714,8 @@
       "size": "58",
       "source": "page_text",
       "target_size_match": true,
-      "title": "Bicicleta de estrada em alumínio, Mara Trek, modelo 2025 ...Bicicleta de estrada Trek Domane AL 2, azul/pretoonVeló cycling",
-      "updated_at": "2026-12-14T19:11:26.186506+00:00",
+      "title": "Bicicleta de estrada em alumínio, Mara Trek, modelo 2025 ...Bicicleta elétrica de estrada, marca Trek, modelo 2025 ...Bicicleta de estrada Trek Domane AL 2, azul/pretoonVeló cycling",
+      "updated_at": "2026-12-22T06:47:27.534337+00:00",
       "url": "https://www.onvelo.pt/bicicleta-de-estrada-trek-domane-al-4-b17eab/",
       "year": 2025
     },
@@ -1017,6 +1017,21 @@
       "title": "Bicicleta SCOTT Addict Gravel Premium Watery | LisbonBike",
       "updated_at": "2026-11-07T01:01:52.665308+00:00",
       "url": "https://lisbonbike.pt/produto/bicicleta-scott-addict-gravel-premium-watery-green-2027/",
+      "year": 2027
+    },
+    "5b252fdc777f80fa18032209": {
+      "availability": "out_of_stock",
+      "domain": "ibkbike.pt",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 5199.0,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Bicicletas Carretera Scott Addict RC 30 2027 Carbon Black",
+      "updated_at": "2026-12-22T06:47:27.534609+00:00",
+      "url": "https://ibkbike.pt/products/scott-addict-rc-30-2027-carbon-black",
       "year": 2027
     },
     "5c4ec3eb9ffc264b047f9c50": {
@@ -1425,6 +1440,21 @@
       "title": "Scott Addict eRIDE – IBKBike | Online Bike Shop & Cycling ...",
       "updated_at": "2026-12-16T19:45:25.581622+00:00",
       "url": "https://ibkbike.pt/collections/scott-addict-eride",
+      "year": 2024
+    },
+    "789c43514f20491bb8179fda": {
+      "availability": "out_of_stock",
+      "domain": "deporvillage.com",
+      "last_alerted": null,
+      "model": "Merida Scultura Endurance",
+      "price": 2499.0,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Bicicleta Carretera Merida Scultura Endurance 4000 2024 ...Road Bike Merida Scultura Endurance 4000 2024 | DeporvillageBicicleta Carretera Merida Scultura Endurance 4000 azulMerida Scultura Endurance 4000 Road Bike | DeporvillageBicicleta de estrada Merida Scultura Endurance 4000 2024 ...",
+      "updated_at": "2026-12-22T06:47:27.534517+00:00",
+      "url": "https://www.deporvillage.com/bicicleta-carretera-merida-scultura-endurance-4000-2024",
       "year": 2024
     },
     "7a560929cc68dd203e11b008": {
@@ -1871,8 +1901,8 @@
       "size": "60",
       "source": "page_text",
       "target_size_match": true,
-      "title": "Bicicleta de estrada em alumínio, Mara Trek, modelo 2025 ...Bicicleta de estrada Trek Domane AL 2, azul/pretoonVeló cycling",
-      "updated_at": "2026-12-14T19:11:26.186534+00:00",
+      "title": "Bicicleta de estrada em alumínio, Mara Trek, modelo 2025 ...Bicicleta elétrica de estrada, marca Trek, modelo 2025 ...Bicicleta de estrada Trek Domane AL 2, azul/pretoonVeló cycling",
+      "updated_at": "2026-12-22T06:47:27.534424+00:00",
       "url": "https://www.onvelo.pt/bicicleta-de-estrada-trek-domane-al-4-b17eab/",
       "year": 2025
     },
@@ -2387,6 +2417,21 @@
       "updated_at": "2026-10-18T15:59:26.697634+00:00",
       "url": "https://www.deporvillage.net/orbea-orca-m30-road-bike-white-grey",
       "year": 2026
+    },
+    "d19e0291b454fd2c4328d6c3": {
+      "availability": "out_of_stock",
+      "domain": "deporvillage.com",
+      "last_alerted": null,
+      "model": "Merida Scultura Endurance",
+      "price": 2499.0,
+      "seller_type": "store",
+      "size": "L",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Bicicleta Carretera Merida Scultura Endurance 4000 2024 ...Road Bike Merida Scultura Endurance 4000 2024 | DeporvillageBicicleta Carretera Merida Scultura Endurance 4000 azulMerida Scultura Endurance 4000 Road Bike | DeporvillageBicicleta de estrada Merida Scultura Endurance 4000 2024 ...",
+      "updated_at": "2026-12-22T06:47:27.534504+00:00",
+      "url": "https://www.deporvillage.com/bicicleta-carretera-merida-scultura-endurance-4000-2024",
+      "year": 2024
     },
     "d1df9780d89d43f1ad0dea43": {
       "availability": "in_stock",
