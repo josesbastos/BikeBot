@@ -1458,7 +1458,7 @@
       "year": 2024
     },
     "7a560929cc68dd203e11b008": {
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "domain": "ibkbike.com",
       "last_alerted": null,
       "model": "Orbea Orca M30",
@@ -1468,7 +1468,7 @@
       "source": "structured_data",
       "target_size_match": true,
       "title": "Orbea Orca M30 2027 Iris White Gloss/Lilac Matt",
-      "updated_at": "2026-12-19T09:11:42.220073+00:00",
+      "updated_at": "2026-12-23T06:04:46.780906+00:00",
       "url": "https://www.ibkbike.com/products/frames-bike-road-orbea-orca-m30-2027-iris-white-gloss",
       "year": 2027
     },
