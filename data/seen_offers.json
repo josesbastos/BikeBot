@@ -2314,6 +2314,21 @@
       "url": "https://lisbonbike.pt/produto/bicicleta-scott-addict-30-cumulus-white/",
       "year": 2026
     },
+    "c9aef1bd1330cbe3b5679db1": {
+      "availability": "in_stock",
+      "domain": "bikeplanet.pt",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 3599.0,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "SCOTT ADDICT GRAVEL 30 - 2027 – BikePlanet",
+      "updated_at": "2026-12-25T01:25:56.649227+00:00",
+      "url": "https://www.bikeplanet.pt/products/scott-addict-gravel-30-2027",
+      "year": 2027
+    },
     "cc4d3db6065f97c06d395d3b": {
       "availability": "out_of_stock",
       "domain": "alltricks.pt",
