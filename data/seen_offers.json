@@ -683,8 +683,8 @@
       "size": "57",
       "source": "structured_data",
       "target_size_match": true,
-      "title": "Orbea Orca M30 Road Bike Shimano 105 12S 700 mm Slate Blue ...",
-      "updated_at": "2026-12-21T05:36:14.548067+00:00",
+      "title": "Orbea Orca M30 Road Bike Shimano 105 12S 700 mm Slate Blue ...BICICLETA ORBEA ORCA AERO M30iLTD 2025 – WESTBIKEorbea orca m30 - Bicicletas - OLX PortugalBicicleta de Estrada Orbea Orca M30 Shimano 105 2025",
+      "updated_at": "2026-12-25T18:53:27.303751+00:00",
       "url": "https://www.alltricks.pt/F-41505-velos-route-_-cyclocross-_-triathlon/P-2894923-orbea_orca_m30_road_bike_shimano_105_12s_700_mm_slate_blue_2025",
       "year": 2025
     },
@@ -834,8 +834,8 @@
       "size": "58",
       "source": "structured_data",
       "target_size_match": true,
-      "title": "Bicicleta SCOTT Addict 30 Carbon Black | LisbonBike",
-      "updated_at": "2026-12-21T05:36:14.548193+00:00",
+      "title": "Bicicleta SCOTT Addict 30 Carbon Black - LisbonBike",
+      "updated_at": "2026-12-25T18:53:27.303767+00:00",
       "url": "https://lisbonbike.pt/produto/bicicleta-scott-addict-30-carbon-black/",
       "year": 2026
     },
@@ -898,6 +898,21 @@
       "updated_at": "2026-10-24T16:02:17.763793+00:00",
       "url": "https://www.bikeplanet.pt/products/scott-addict-gravel-rc-2026",
       "year": 2026
+    },
+    "5291b1dcbc000da738411d25": {
+      "availability": "in_stock",
+      "domain": "us.ibkbike.com",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 6415.71,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Scott Addict 25 2027 Iron Grey – IBKBike | Online Bike Shop ...",
+      "updated_at": "2026-12-25T18:53:27.303865+00:00",
+      "url": "https://us.ibkbike.com/products/scott-addict-25-2027-iron-grey",
+      "year": 2027
     },
     "52b319a152ebacbaaac991ba": {
       "availability": "in_stock",
@@ -2209,6 +2224,21 @@
       "url": "https://ibkbike.pt/products/bikes-road-synapse-carbon-2-cannondale-2025-grey",
       "year": 2025
     },
+    "bcfc93c86b220925e5ba01e9": {
+      "availability": "out_of_stock",
+      "domain": "ibkbike.com",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 5199.0,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Scott Addict RC 30 2027 Carbon Black - ibkbike.com",
+      "updated_at": "2026-12-25T18:53:27.303825+00:00",
+      "url": "https://www.ibkbike.com/products/scott-addict-rc-30-2027-carbon-black",
+      "year": 2027
+    },
     "be3ab7dc686c8ce2a1269224": {
       "availability": "in_stock",
       "domain": "lisbonbike.pt",
@@ -2645,6 +2675,21 @@
       "url": "https://www.alltricks.pt/F-41505-velos-route-_-cyclocross-_-triathlon/P-2057704-cannondale_synapse_carbon_2_rl_shimano_ultegra_11v_700_mm_black_pearl_2023_road_bike",
       "year": 2023
     },
+    "e6e0f18969d9cb3b68bf7f0f": {
+      "availability": "in_stock",
+      "domain": "lisbonbike.pt",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 5999.99,
+      "seller_type": "store",
+      "size": "58",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Bicicleta SCOTT Addict Gravel 10 Lupine Grey | LisbonBike",
+      "updated_at": "2026-12-25T18:53:27.303846+00:00",
+      "url": "https://lisbonbike.pt/produto/bicicleta-scott-addict-gravel-10-lupine-grey-2027/",
+      "year": 2027
+    },
     "e780003ff2f2b7389357a0d3": {
       "availability": "out_of_stock",
       "domain": "alltricks.pt",
@@ -2794,6 +2839,21 @@
       "title": "Trek Domane AL 4 Gen 4 Gloss Supernova | LisbonBike",
       "updated_at": "2026-12-14T00:55:30.158823+00:00",
       "url": "https://lisbonbike.pt/produto/bicicleta-trek-domane-al-4-gen-4-gloss-supernova/",
+      "year": 2027
+    },
+    "ff620605ca69350663933a0c": {
+      "availability": "in_stock",
+      "domain": "lisbonbike.pt",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 5999.99,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Bicicleta SCOTT Addict Gravel 10 Lupine Grey | LisbonBike",
+      "updated_at": "2026-12-25T18:53:27.303856+00:00",
+      "url": "https://lisbonbike.pt/produto/bicicleta-scott-addict-gravel-10-lupine-grey-2027/",
       "year": 2027
     }
   }
