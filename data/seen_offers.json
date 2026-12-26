@@ -729,8 +729,8 @@
       "size": "58",
       "source": "page_text",
       "target_size_match": true,
-      "title": "Bicicleta de estrada em alumínio, Mara Trek, modelo 2025 ...Bicicleta de estrada Trek Domane AL 2, azul/pretoonVeló cycling",
-      "updated_at": "2026-12-24T18:47:47.171941+00:00",
+      "title": "Bicicleta de estrada em alumínio, Mara Trek, modelo 2025 ...Bicicleta de estrada Trek Domane AL 2, azul/pretoBicicleta elétrica de estrada, marca Trek, modelo 2025 ...onVeló cycling",
+      "updated_at": "2026-12-26T21:51:15.427957+00:00",
       "url": "https://www.onvelo.pt/bicicleta-de-estrada-trek-domane-al-4-b17eab/",
       "year": 2025
     },
@@ -1202,9 +1202,10 @@
       "year": 2026
     },
     "67435a1d5ec07ebd83cda20d": {
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "domain": "alltricks.pt",
-      "last_alerted": null,
+      "last_alerted": "2026-12-26T21:51:15.633781+00:00",
+      "last_alerted_price": 1799.0,
       "model": "CUBE Attain C:62",
       "price": 1799.0,
       "seller_type": "store",
@@ -1212,7 +1213,7 @@
       "source": "structured_data",
       "target_size_match": true,
       "title": "Cube Attain C:62 Race Road Bike with Shimano 105 12-Speed ...",
-      "updated_at": "2026-10-03T23:57:00.620721+00:00",
+      "updated_at": "2026-12-26T21:51:15.633781+00:00",
       "url": "https://www.alltricks.pt/F-41505-velos-route-_-cyclocross-_-triathlon/P-3358172-cube_attain_c_62_race_road_bike_with_shimano_105_12_speed_drivetrain__700_mm__frostymint_green__2027",
       "year": 2027
     },
@@ -1931,8 +1932,8 @@
       "size": "60",
       "source": "page_text",
       "target_size_match": true,
-      "title": "Bicicleta de estrada em alumínio, Mara Trek, modelo 2025 ...Bicicleta de estrada Trek Domane AL 2, azul/pretoonVeló cycling",
-      "updated_at": "2026-12-24T18:47:47.172027+00:00",
+      "title": "Bicicleta de estrada em alumínio, Mara Trek, modelo 2025 ...Bicicleta de estrada Trek Domane AL 2, azul/pretoBicicleta elétrica de estrada, marca Trek, modelo 2025 ...onVeló cycling",
+      "updated_at": "2026-12-26T21:51:15.428018+00:00",
       "url": "https://www.onvelo.pt/bicicleta-de-estrada-trek-domane-al-4-b17eab/",
       "year": 2025
     },
