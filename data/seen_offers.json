@@ -2586,6 +2586,21 @@
       "url": "https://www.bike-discount.de/en/giant-defy-advanced-2-pearl-white",
       "year": 2027
     },
+    "dabd242d9c28fb29bbf408b4": {
+      "availability": "in_stock",
+      "domain": "alltricks.pt",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 8499.0,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Scott Addict RC Pro Road Bike with Shimano Dura-Ace Di2 12 ...",
+      "updated_at": "2026-12-27T05:43:22.442759+00:00",
+      "url": "https://www.alltricks.pt/F-41505-velos-route-_-cyclocross-_-triathlon/P-3385161-scott_addict_rc_pro_road_bike_with_shimano_dura_ace_di2_12_speed__700_mm__gray_green__2026",
+      "year": 2026
+    },
     "dac528d8557d4f8d19cc2118": {
       "availability": "out_of_stock",
       "domain": "biciescapa.com",
