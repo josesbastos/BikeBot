@@ -864,8 +864,8 @@
       "size": "58",
       "source": "structured_data",
       "target_size_match": true,
-      "title": "Bicicleta SCOTT Addict 30 Carbon Black | LisbonBike",
-      "updated_at": "2026-12-29T23:38:09.319359+00:00",
+      "title": "Bicicleta SCOTT Addict 30 Carbon Black - LisbonBike",
+      "updated_at": "2027-01-02T02:04:25.970465+00:00",
       "url": "https://lisbonbike.pt/produto/bicicleta-scott-addict-30-carbon-black/",
       "year": 2026
     },
@@ -1992,8 +1992,8 @@
       "size": "L",
       "source": "page_text",
       "target_size_match": true,
-      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...Bicicleta de Estrada Merida Scultura Endurance 4000 ...Compre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...Bicicleta MERIDA Scultura Endurance 4000 2025 - sanferbike.comBicicleta Merida Scultura Endurance 4000 2027 - benebike.ptmerida scultura 4000 - Bicicletas | OLX Portugalmerida scultura 4000 - Bicicletas de estrada | OLX Portugal",
-      "updated_at": "2026-12-30T14:19:17.285936+00:00",
+      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...Bicicleta de Estrada Merida Scultura Endurance 4000 ...Compre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...Bicicleta Merida Scultura Endurance 4000 2027 - benebike.ptBicicleta MERIDA Scultura Endurance 4000 2025 - sanferbike.comBicicleta MERIDA Scultura Endurance 4000 2027 - sanferbike.commerida scultura 4000 - Bicicletas | OLX Portugal",
+      "updated_at": "2027-01-02T02:04:25.970415+00:00",
       "url": "https://www.deporvillage.pt/bicicleta-de-estrada-merida-scultura-4000-2024-cinzento",
       "year": 2024
     },
@@ -2174,8 +2174,8 @@
       "size": "XL",
       "source": "page_text",
       "target_size_match": true,
-      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...Bicicleta de Estrada Merida Scultura Endurance 4000 ...Compre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...Bicicleta MERIDA Scultura Endurance 4000 2025 - sanferbike.comBicicleta Merida Scultura Endurance 4000 2027 - benebike.ptmerida scultura 4000 - Bicicletas | OLX Portugalmerida scultura 4000 - Bicicletas de estrada | OLX Portugal",
-      "updated_at": "2026-12-30T14:19:17.285947+00:00",
+      "title": "Bicicleta de estrada Merida Scultura Endurance 4000 2024 ...Bicicleta de Estrada Merida Scultura Endurance 4000 ...Compre Merida 2025 Scultura Endurance 4000 - Bicicleta de ...Bicicleta Merida Scultura Endurance 4000 2027 - benebike.ptBicicleta MERIDA Scultura Endurance 4000 2025 - sanferbike.comBicicleta MERIDA Scultura Endurance 4000 2027 - sanferbike.commerida scultura 4000 - Bicicletas | OLX Portugal",
+      "updated_at": "2027-01-02T02:04:25.970430+00:00",
       "url": "https://www.deporvillage.pt/bicicleta-de-estrada-merida-scultura-4000-2024-cinzento",
       "year": 2024
     },
@@ -2645,6 +2645,21 @@
       "updated_at": "2026-10-31T12:26:31.477687+00:00",
       "url": "https://www.bikeplanet.pt/products/scott-addict-gravel-20-2026",
       "year": 2026
+    },
+    "de4fa23964cbd2d411be9edf": {
+      "availability": "in_stock",
+      "domain": "ibkbike.com",
+      "last_alerted": null,
+      "model": "Scott Addict",
+      "price": 3330.64,
+      "seller_type": "store",
+      "size": "XL",
+      "source": "structured_data",
+      "target_size_match": true,
+      "title": "Scott Addict 50 2027 Tungsten Grey – IBKBike | Online Bike ...",
+      "updated_at": "2027-01-02T02:04:25.970455+00:00",
+      "url": "https://www.ibkbike.com/en-us/products/scott-addict-50-2027-tungsten-grey",
+      "year": 2027
     },
     "dfe09459c188627881e0762d": {
       "availability": "out_of_stock",
